@@ -1,0 +1,36 @@
+@page { size: letter; margin: .65in; }
+
+@media print {
+  :root, body { background: white; color: black; font-size: 10pt; }
+  .skip-link, .category-nav, .hero img, .app-downloads, .back-to-top { display: none; }
+  .container { width: auto; }
+  .hero, .footer, .help, .mobile-app, .form-entry, .form-link {
+    color: black;
+    background: transparent;
+    border: 0;
+    padding: 0;
+  }
+  .hero-inner, main { padding: 0; }
+  .hero { margin-bottom: 14pt; }
+  .hero h1 { font-size: 23pt; }
+  .hero p, .review, .mailing { color: black; font-size: inherit; }
+  .intro, .category, .help, .mobile-app { margin-bottom: 14pt; }
+  .help + .help { margin-top: 0; }
+  .help-links a { display: inline; padding: 0; }
+  h2 { color: black; font-size: 15pt; }
+  h3 { font-size: 11pt; }
+  h2, h3 { break-after: avoid; }
+  .form-list { display: block; }
+  .form-entry { break-inside: avoid; margin-bottom: 9pt; }
+  .form-link { margin: 0; min-height: 0; }
+  .form-link span { display: inline; margin-left: .3em; }
+  .guidance { border: 0; padding: 0; }
+  a, .footer a, .mailing strong { color: black; }
+  a[href^='https://']::after {
+    content: ' (' attr(href) ')';
+    font-size: 8.5pt;
+    font-weight: normal;
+    overflow-wrap: anywhere;
+  }
+  .form-link::after { display: block; }
+}
